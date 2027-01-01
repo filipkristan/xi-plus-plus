@@ -6,6 +6,8 @@ A small, fast IDE for C, written in C99 on top of raylib.
 
 ![xi++](assets/screenshot.png)
 
+XII is twice the value of VI, and it uses the C incrementor, so it's styled as xi++.
+
 ## Build
 
 ```sh
@@ -40,5 +42,3 @@ Before every build, xi++ flags common C mistakes in the Errors panel (`F8` steps
 | `F2` | Vi mode |
 | `` Ctrl+` `` | Terminal |
 | `F1` | All shortcuts |
-
-XII is twice the value of VI, and it uses the C incrementor, so it's styled as xi++.
