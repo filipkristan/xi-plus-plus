@@ -41,4 +41,4 @@ Before every build, xi++ flags common C mistakes in the Errors panel (`F8` steps
 | `` Ctrl+` `` | Terminal |
 | `F1` | All shortcuts |
 
-xi++ is twice the value of vi, and it uses the C incrementor.
+XII is twice the value of VI, and it uses the C incrementor, so it's styled as xi++.
