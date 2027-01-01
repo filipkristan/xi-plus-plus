@@ -41,6 +41,4 @@ Before every build, xi++ flags common C mistakes in the Errors panel (`F8` steps
 | `` Ctrl+` `` | Terminal |
 | `F1` | All shortcuts |
 
-## The name
-
-**xi** is one letter from **vi**, and in Roman numerals xi (11) beats vi (6). **++** is C's increment operator.
+xi++ is twice the value of vi, and it uses the C incrementor.
